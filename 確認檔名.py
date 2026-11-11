@@ -2,6 +2,7 @@ import os
 import pandas as pd
 
 # base_floder_path 要輸入使用者的電腦文件路徑
+#excel_path 要使用的xlsx檔為公司清單，需自行生成
 # ================= 參數設定 =================
 base_folder_path = r"G:\我的雲端硬碟\參考論文\永續報告書"
 excel_path = "company_list.xlsx"

@@ -47,3 +47,15 @@ G_negative：治理面負向情緒(句數)<br>
 non_neutral：非ESG中立情緒(句數)<br>
 non_positive：非ESG正向情緒(句數)<br>
 non_negative：非ESG負向情緒(句數)<br>
+
+程式執行環境：<br>
+程式語言：Python	=> 3.11.2（64-bit）
+大型語言模型(LLM)：Google Gemini	=> gemini-3.5-flash-lite
+PDF處理工具：PyMuPDF(fitz)	=> 1.28.2
+資料處理工具：pandas	=> 3.0.6
+OCR工具：rapidocr-onnxruntime	=> 1.4.4
+作業系統：Windows 11	=> 26H2
+程式執行環境：Pycharm	=> PyCharm 2023.1.2
+API使用方式：Google Gemini API	=> Python SDK、API Key 驗證
+API相關套件：google.generativeai	=> 0.8.6
+
